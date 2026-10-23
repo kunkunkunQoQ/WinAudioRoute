@@ -39,7 +39,7 @@
     <Authors>kunkunkunQoQ</Authors>
     <Company>kunkunkunQoQ</Company>
     <Product>WinAudioRoute</Product>
-    <Description>Modern Windows audio control for .NET: enumerate audio devices, read and write application and device volume/mute, switch the system default device per role, route a single application's audio to a chosen device, and observe device/session change events.</Description>
+    <Description>[Deprecated / 停更] Modern Windows audio control for .NET. This project is deprecated and no longer maintained; please migrate to SonicRoute (https://github.com/kunkunkunQoQ/SonicRoute).</Description>
     <PackageTags>windows;audio;wasapi;coreaudio;mmdevice;audio-session;volume;per-app-routing;sdk;cli</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/kunkunkunQoQ/WinAudioRoute</PackageProjectUrl>

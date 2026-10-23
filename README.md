@@ -1,5 +1,24 @@
 # WinAudioRoute
 
+[![Status: Deprecated](https://img.shields.io/badge/Status-Deprecated%20%2F%20%E5%81%9C%E6%9B%B4-red.svg)](https://github.com/kunkunkunQoQ/SonicRoute)
+[![Migrate to SonicRoute](https://img.shields.io/badge/Recommended-SonicRoute-blue.svg)](https://github.com/kunkunkunQoQ/SonicRoute)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> [!IMPORTANT]
+> ### ⚠️ 项目停更与迁移公告 / Project Deprecation Notice
+>
+> **本项目（WinAudioRoute）已停止维护与更新（停更状态）。**
+>
+> 如果你需要 Windows 环境下更完善、持续更新且功能丰富的音频控制与应用路由解决方案，请前往使用 **[SonicRoute (音跃)](https://github.com/kunkunkunQoQ/SonicRoute)**。
+>
+> ---
+>
+> **WinAudioRoute is deprecated and is no longer actively maintained.**
+>
+> For active Windows audio device/session routing, rich features, and continuous support, please visit **[SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute)**.
+
+---
+
 **Modern Windows audio control for .NET.**
 
 - **Audio devices** — enumerate playback/recording endpoints in any state
@@ -512,7 +531,11 @@ mutation suite restored the default device and per-app routing state.
 
 ## Contributing
 
-Issues and pull requests are welcome.
+> [!WARNING]
+> **本项目已处于停更状态，不再接收新的功能开发或 Pull Request。**
+> 如需最新功能、日常维护与问题反馈，请直接前往 **[SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute)**。
+>
+> WinAudioRoute is deprecated and no longer accepting contributions. Please visit [SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute) for active development and support.
 
 ```powershell
 git clone https://github.com/kunkunkunQoQ/WinAudioRoute.git
@@ -545,17 +568,16 @@ manually triggered workflow for a self-hosted runner with audio devices.
 
 ---
 
-## Origin
+## Project Status & Origin
 
 WinAudioRoute was extracted from audio infrastructure originally developed for
 [SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute).
 
-The two projects are now maintained independently:
-
-- **WinAudioRoute** is a reusable .NET library and CLI for Windows audio control.
-- **SonicRoute** remains an independent desktop application with its own audio core.
-
-They may share implementation lessons and fixes, but SonicRoute does not depend on WinAudioRoute.
+> [!NOTE]
+> **项目现状 / Current Status**：
+> WinAudioRoute 作为独立类库与 CLI 现已**停止维护与更新（停更状态）**。相关 Windows 音频控制、路由算法、会话管理等功能已持续演进并整合于 **[SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute)**。推荐所有用户与开发者前往使用 SonicRoute。
+>
+> WinAudioRoute is deprecated and no longer maintained as an independent project. All modern Windows audio routing and management features continue to be actively developed in **[SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute)**.
 
 ---
 
